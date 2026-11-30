@@ -10,3 +10,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: echo "Running Odoo tests for version 18.0"
+
+# local change for testing: this workflow differs from the template
